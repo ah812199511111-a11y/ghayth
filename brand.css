@@ -71,3 +71,6 @@ html[data-ath] .zad-pa-row{align-items:flex-start;margin:2px 0}
 html[data-ath] .zad-pa-row span{display:block;min-width:0;line-height:1.55;overflow-wrap:anywhere}
 html[data-ath] .zad-pa h4{margin-top:14px;line-height:1.45}
 html[data-ath] .zad-pa-grid label{line-height:1.45}
+
+/* second, quieter line under a settings label */
+.ath-pa-sub{display:block;font-size:12px;line-height:1.5;opacity:.8;margin-top:2px}
