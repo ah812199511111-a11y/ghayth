@@ -48,5 +48,6 @@ function queue(){ if(t) return; t=setTimeout(function(){t=null;brand();},120); }
 new MutationObserver(queue).observe(document.documentElement,{childList:true,subtree:true});
 document.addEventListener('DOMContentLoaded',brand);
 window.addEventListener('load',brand);
-brand();
+try { brand(); } finally { document.documentElement.classList.add('brand-ready'); }
+setTimeout(function () { document.documentElement.classList.add('brand-ready'); }, 1500);
 })();
