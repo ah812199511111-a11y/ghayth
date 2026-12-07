@@ -124,3 +124,6 @@ html[data-ath="3"] .zh-ic.b1{background:linear-gradient(145deg,#7fcbb0,#7fcbb0);
 html[data-ath="3"] .zh-ic.b2{background:linear-gradient(145deg,#a9dfc9,#a9dfc9);color:#0e1a15!important}
 html[data-ath="3"] .zh-ic.b3{background:linear-gradient(145deg,#3c6b57,#3c6b57);color:#eef5f1!important}
 html[data-ath="3"] .zh-ic.b4{background:linear-gradient(145deg,#2a4b3e,#2a4b3e);color:#eef5f1!important}
+/* a photo tile keeps a filled circle while its webp is still decoding,
+   so the home grid never shows an empty white circle on first open */
+html[data-ath] .zh-ic img{background:linear-gradient(145deg,color-mix(in srgb,var(--accent) 78%,#000),color-mix(in srgb,var(--accent) 52%,#000))}
