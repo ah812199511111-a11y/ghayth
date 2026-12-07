@@ -74,3 +74,13 @@ html[data-ath] .zad-pa-grid label{line-height:1.45}
 
 /* second, quieter line under a settings label */
 .ath-pa-sub{display:block;font-size:12px;line-height:1.5;opacity:.8;margin-top:2px}
+/* real Amiri bold so tashkeel is not synthetically thickened */
+@font-face{font-family:'Amiri';src:url('fonts/amiri-700.woff2') format('woff2');font-weight:700;font-display:swap}
+/* next-prayer countdown stays on one line */
+html[data-ath] .zh-r{white-space:nowrap;flex:0 0 auto}
+html[data-ath] .zh-l{min-width:0}
+@font-face{font-family:'Amiri Quran';src:url('fonts/amiriquran-400.ttf') format('truetype');font-weight:400;font-display:swap}
+/* scripture + dhikr text: use the device's Arabic face so diacritics sit correctly
+   (the self-hosted Amiri web font renders marks detached in Chromium) */
+html[data-ath] :is(.zad-reader,.zad-quran,.zad-dua,.zad-page,.zad-rd-text,.zad-idx-list .zad-res,.mp-hb,.mp-h small,.mp-b,.mp-sn,.zad-rs-text,.zad-rd-pill span,.zad-sb-cur,.zad-sb-box,.zh-dk-b p,.zad-asma-big,.zad-asma-hadith p,.zad-asma-t){
+  font-family:"Geeza Pro","Noto Naskh Arabic","Scheherazade New","Damascus",serif!important}
