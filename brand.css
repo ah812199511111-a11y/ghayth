@@ -25,6 +25,7 @@ font-size:14.5px!important;line-height:1.85!important;letter-spacing:0!important
 font-weight:400!important;display:block;text-align:center;padding:0 18px}
 .zad-splash-sub{font-size:18px!important;margin-top:6px;padding:0 26px;line-height:2!important}
 .zad-brand b{font-family:'Aref Ruqaa',serif!important}
+.ath-dl{display:block}
 .ath-dot{display:inline-block;width:7px;height:7px;border:1px solid #a8863c;transform:rotate(45deg);margin:0 10px;vertical-align:middle;opacity:.9}
 .ath-med{position:relative;width:198px;margin:0 auto}
 .ath-med svg{display:block;width:100%;height:auto;color:var(--accent)}
