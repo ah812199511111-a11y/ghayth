@@ -84,3 +84,28 @@ html[data-ath] .zh-l{min-width:0}
    (the self-hosted Amiri web font renders marks detached in Chromium) */
 html[data-ath] :is(.zad-reader,.zad-quran,.zad-dua,.zad-page,.zad-rd-text,.zad-idx-list .zad-res,.mp-hb,.mp-h small,.mp-b,.mp-sn,.zad-rs-text,.zad-rd-pill span,.zad-sb-cur,.zad-sb-box,.zh-dk-b p,.zad-asma-big,.zad-asma-hadith p,.zad-asma-t){
   font-family:"Geeza Pro","Noto Naskh Arabic","Scheherazade New","Damascus",serif!important}
+/* ---- every tile and icon in the app's own palette, four steps of one hue ---- */
+html[data-ath] .zh-ic.b1{background:linear-gradient(145deg,var(--accent),color-mix(in srgb,var(--accent) 74%,#000));color:var(--accent-ink)}
+html[data-ath] .zh-ic.b2{background:linear-gradient(145deg,color-mix(in srgb,var(--accent) 84%,#000),color-mix(in srgb,var(--accent) 60%,#000));color:#fff}
+html[data-ath] .zh-ic.b3{background:linear-gradient(145deg,color-mix(in srgb,var(--accent) 42%,#fff),color-mix(in srgb,var(--accent) 62%,#fff));color:color-mix(in srgb,var(--accent) 80%,#000)}
+html[data-ath] .zh-ic.b4{background:linear-gradient(145deg,color-mix(in srgb,var(--accent) 16%,var(--card)),color-mix(in srgb,var(--accent) 32%,var(--card)));color:color-mix(in srgb,var(--accent) 85%,#000)}
+html[data-ath] .zh-ic{box-shadow:0 6px 14px color-mix(in srgb,var(--accent) 18%,transparent)}
+
+/* ---- Quran reader frame: was ZAD blue ---- */
+html[data-ath] .zad-rd[data-rth="blue"]{--orn:var(--accent);--orn2:color-mix(in srgb,var(--accent) 68%,#000)}
+html[data-ath] .zad-rd-pill{border-color:color-mix(in srgb,var(--accent) 45%,#fff)!important;background:var(--card)!important}
+html[data-ath] .zad-rd-pill:before,html[data-ath] .zad-rd-pill:after{background:var(--accent)!important}
+html[data-ath] .zad-rd-pill span{color:var(--ink)!important}
+html[data-ath] .zad-rd-badge{border-color:color-mix(in srgb,var(--accent) 45%,#fff)!important;background:var(--card)!important;color:var(--ink)!important}
+html[data-ath] .zad-rd-c,html[data-ath] .zad-rd-eye{background:var(--soft)!important;color:var(--accent)!important}
+html[data-ath] .zad-rd[data-rth="blue"] .mp-hb{background:linear-gradient(180deg,color-mix(in srgb,var(--accent) 12%,var(--card)),color-mix(in srgb,var(--accent) 22%,var(--card)))!important;border-color:var(--accent)!important;color:color-mix(in srgb,var(--accent) 80%,#000)!important}
+html[data-ath] .zad-gutter{border-top-color:var(--accent)!important;border-bottom-color:var(--accent)!important}
+html[data-ath] .zad-rd-show{background:var(--soft)!important;color:var(--accent)!important}
+
+/* ---- the more/settings list: was ZAD white and blue ---- */
+html[data-ath] .zad-menu{background:var(--bg)!important;color:var(--ink)!important}
+html[data-ath] .zad-menu-sec{background:color-mix(in srgb,var(--accent) 10%,var(--card))!important;color:var(--ink2)!important}
+html[data-ath] .zad-mi{background:var(--card)!important;color:var(--ink)!important}
+html[data-ath] .zad-mi>em,html[data-ath] .zad-menu .zad-note,html[data-ath] .zad-bm-go small{color:var(--ink2)!important}
+html[data-ath] .zad-mi>i{color:var(--accent)!important}
+html[data-ath] .zad-menu .zad-ghost{border-color:var(--line)!important;color:var(--accent)!important}
